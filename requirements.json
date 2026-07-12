@@ -1,0 +1,38 @@
+{
+  "project_name": "إدارة الأسعار",
+  "project_type": "ecommerce",
+  "color_palette": "emerald-600 and teal-500",
+  "modules": [
+    "موردين",
+    "منتجات",
+    "فواتير"
+  ],
+  "pages": [
+    "index",
+    "login",
+    "register",
+    "list_providers",
+    "list_products",
+    "list_invoices",
+    "create_invoice",
+    "view_invoice"
+  ],
+  "permissions": {
+    "guest": [
+      "index"
+    ],
+    "user": [
+      "index",
+      "list_providers",
+      "list_products"
+    ],
+    "admin": [
+      "index",
+      "list_providers",
+      "list_products",
+      "list_invoices",
+      "create_invoice",
+      "view_invoice"
+    ]
+  }
+}
